@@ -11,7 +11,7 @@ An Electron-class two-stage launcher with a kick stage, flying from Launch Compl
 To come. The main deliverable is a **Pareto front of payload mass against insertion success probability**, with the payload-maximising design marked on it.
 
 ## Method
-1. **Simulator.** Planar point-mass ascent in an Earth-centred inertial frame, with altitude-dependent thrust, drag from the US Standard Atmosphere 1976, a co-rotating atmosphere, staging, fairing and battery jettison events, and a kick-stage circularisation burn at apogee. The full derivation of the equations of motion is in [`docs/formulation_notes.pdf`](docs/formulation_notes.pdf).
+1. **Simulator.** Planar point-mass ascent in an Earth-centred inertial frame, with altitude-dependent thrust, drag from the US Standard Atmosphere 1976, a co-rotating atmosphere, staging, fairing and battery jettison events, and a kick-stage circularisation burn at apogee.
 2. **Nominal optimisation.** Pitch kick, gravity turn and linear tangent steering parameters chosen to maximise payload, subject to the target orbit and a maximum dynamic pressure (SciPy SLSQP with multiple starts).
 3. **Monte Carlo dispersion.** Uncertainty in thrust, specific impulse, dry mass, propellant loading, drag coefficient and air density applied to the nominal design.
 4. **Robust optimisation.** Sample average approximation with a quantile constraint on the kick-stage propellant margin, swept to trace the Pareto front. Every design is validated on a fresh out-of-sample set of runs.
