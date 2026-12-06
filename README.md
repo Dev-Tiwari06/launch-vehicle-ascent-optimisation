@@ -40,4 +40,4 @@ Notebooks to follow.
 ## Author
 Dev Tiwari, Engineering Science, University of Auckland
 
-*Independent student project, not affiliated with or endorsed by Rocket Lab.*
+*Independent project
