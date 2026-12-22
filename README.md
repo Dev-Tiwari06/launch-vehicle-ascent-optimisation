@@ -22,7 +22,6 @@ Published Rocket Lab figures for lift-off mass, stage thrust, specific impulse a
 
 ## Repo structure
 ```
-docs/        formulation notes (derivation of the equations of motion)
 src/         simulator, guidance, orbit, optimisation and Monte Carlo modules
 notebooks/   one notebook per phase, added as the project progresses
 results/     figures and output tables
@@ -40,4 +39,4 @@ Notebooks to follow.
 ## Author
 Dev Tiwari, Engineering Science, University of Auckland
 
-*Independent project
+*This project is not affiliated with (or endorsed by) Rocket Lab.*

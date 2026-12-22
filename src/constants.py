@@ -26,6 +26,6 @@ H_TARGET = 500e3
 # Sun-synchronous inclination for a 500 km orbit in rad
 I_TARGET = np.radians(97.4)
 
-# Part of Earth's spin normal to the trajectory plane in rad/s, omega_n = omega_E cos(i)
-# Negative for a sun-synchronous launch, so Earth's rotation works against the ascent
-OMEGA_N = OMEGA_E * np.cos(I_TARGET)
+# Earth's spin rate about the k axis (out of the page) in rad/s, counterclockwise positive
+# Positive for a sun-synchronous launch, so the air moves against the downrange direction
+OMEGA = -OMEGA_E * np.cos(I_TARGET)
