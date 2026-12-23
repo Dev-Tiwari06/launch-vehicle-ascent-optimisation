@@ -29,3 +29,12 @@ I_TARGET = np.radians(97.4)
 # Earth's spin rate about the k axis (out of the page) in rad/s, counterclockwise positive
 # Positive for a sun-synchronous launch, so the air moves against the downrange direction
 OMEGA = -OMEGA_E * np.cos(I_TARGET)
+
+# Molar mass of air (US Standard Atmosphere 1976) in kg/mol
+M0 = 0.0289644
+
+# Universal gas constant (US Standard Atmosphere 1976 value) in J/(mol K)
+R_STAR = 8.31432
+
+# Earth radius used by the standard to convert to geopotential altitude in m
+R0_GEOPOT = 6356766.0
